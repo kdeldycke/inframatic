@@ -1,9 +1,11 @@
 # Changelog
 
-## [`0.1.0.dev0` (unreleased)](https://github.com/kdeldycke/inframatic/compare/main...main)
+## [`0.1.1.dev0` (unreleased)](https://github.com/kdeldycke/inframatic/compare/main...v0.1.0)
 
 > [!WARNING]
 > This version is **not released yet** and is under active development.
+
+## [`0.1.0` (2026-12-05)](https://github.com/kdeldycke/inframatic/compare/main...v0.1.0)
 
 - Add the `apply`, `check` and `facts` commands, which set up macOS machines from records over SSH or locally, then check them for drift.
 - List every record in the table of `apply`, `bootstrap` and `check`, with the records that drift, fail or wait on a step done by hand last.
